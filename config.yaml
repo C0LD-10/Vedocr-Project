@@ -1,6 +1,6 @@
 data:
-  root: data/VedOCR_kaggle_release
-  vocab_path: data/VedOCR_kaggle_release/vocab/char_vocab.txt
+  root: data/VedOCR
+  vocab_path: data/VedOCR/vocab/char_vocab.txt
 
 preprocessing:
   target_h: 32
